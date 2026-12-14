@@ -1,0 +1,54 @@
+{
+  // Debugging goes through the package scripts rather than around them: a
+  // launch config that spells out its own runtime invocation is a second
+  // definition of how this app starts, and it is the one nobody updates.
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Browser: debug on the dev server",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:4250",
+      "webRoot": "${workspaceFolder}/packages/app",
+      "preLaunchTask": "Dev: start",
+      "sourceMapPathOverrides": {
+        "/@fs/*": "*",
+        "webpack:///./*": "${webRoot}/*"
+      },
+      "presentation": {
+        "group": "1-run",
+        "order": 1
+      }
+    },
+    {
+      "name": "Tests: current file (debug)",
+      "type": "node",
+      "request": "launch",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["exec", "vitest", "run", "--no-file-parallelism", "${relativeFile}"],
+      "cwd": "${workspaceFolder}",
+      "autoAttachChildProcesses": true,
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"],
+      "presentation": {
+        "group": "2-tests",
+        "order": 1
+      }
+    },
+    {
+      "name": "Tests: whole suite (debug)",
+      "type": "node",
+      "request": "launch",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["exec", "vitest", "run", "--no-file-parallelism"],
+      "cwd": "${workspaceFolder}",
+      "autoAttachChildProcesses": true,
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"],
+      "presentation": {
+        "group": "2-tests",
+        "order": 2
+      }
+    }
+  ]
+}

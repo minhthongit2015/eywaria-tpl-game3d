@@ -1,0 +1,28 @@
+/*
+ * The page is a play surface, not a document.
+ *
+ * The body fills the viewport and never scrolls: a game that scrolls under a
+ * dragged finger loses the drag it meant to read as input. `overscroll-behavior`
+ * closes the pull-to-refresh gesture on the same grounds.
+ */
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+  background: #05070f;
+}
+
+#app {
+  height: 100%;
+}
+
+canvas {
+  display: block;
+  touch-action: none;
+}

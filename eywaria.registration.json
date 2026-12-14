@@ -1,0 +1,28 @@
+{
+  "$schema": "../../eywaria/packages/system/cli/registry-cli/schema/eywaria.registration.schema.json",
+  "schemaVersion": 1,
+  "eywarians": [
+    {
+      "eywarianId": "eywaria-tpl-game3d",
+      "displayName": "3D game",
+      "kind": "app",
+      "definitions": ["packages/eywarian/src"],
+      "users": "owner-reach",
+      "origins": ["http://localhost:4250", "http://127.0.0.1:4250"]
+    }
+  ],
+  "apps": [
+    {
+      "id": "eywaria-tpl-game3d-web",
+      "name": "3D game",
+      "kind": "web-app",
+      "path": "packages/app",
+      "eywarian": "eywaria-tpl-game3d",
+      "channels": ["web-cdn"],
+      "build": {
+        "command": "pnpm build",
+        "output": "dist"
+      }
+    }
+  ]
+}

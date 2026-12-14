@@ -1,0 +1,27 @@
+{
+  "name": "@eywaria-tpl-game3d/test",
+  "version": "1.0.0",
+  "description": "The only package that owns test files — core rules, the eywarian contract, and the client bootstrap",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@eywaria-libs/data-kits": "workspace:*",
+    "@eywaria-libs/ui-integrations": "workspace:*",
+    "@eywaria/eywaria-client-solidjs": "workspace:*",
+    "@eywaria/eywarian-core": "workspace:*",
+    "@eywaria-tpl-game3d/client": "workspace:*",
+    "@eywaria-tpl-game3d/core": "workspace:*",
+    "@eywaria-tpl-game3d/eywarian": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.21",
+    "typescript": "6.0.3",
+    "vitest": "4.1.7"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "@eywaria-tpl-game3d/eywarian",
+  "version": "1.0.0",
+  "description": "The Eywaria-facing definition for the 3D game — the contract the Eywaria server uses to drive it",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "import": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@eywaria/eywaria-core": "workspace:*",
+    "@eywaria/eywarian-core": "workspace:*",
+    "@eywaria-tpl-game3d/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.21",
+    "typescript": "6.0.3"
+  }
+}

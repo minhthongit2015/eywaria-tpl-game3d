@@ -1,0 +1,34 @@
+{
+  "name": "@eywaria-tpl-game3d/app",
+  "version": "1.0.0",
+  "description": "Browser entry for the 3D game — Vite, the Babylon.js renderer imported by deep module path, and the SolidJS HUD over the core run",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@babylonjs/core": "9.23.0",
+    "@eywaria-libs/design-systems": "workspace:*",
+    "@eywaria-libs/icons": "workspace:*",
+    "@eywaria-libs/ui-integrations": "workspace:*",
+    "@eywaria-libs/ui-library": "workspace:*",
+    "@eywaria-libs/ui-prebuilt": "workspace:*",
+    "@eywaria/eywaria-client-solidjs": "workspace:*",
+    "@eywaria-tpl-game3d/client": "workspace:*",
+    "@eywaria-tpl-game3d/core": "workspace:*",
+    "@eywaria-tpl-game3d/eywarian": "workspace:*",
+    "@solidjs/router": "1.0.0",
+    "solid-js": "1.9.15"
+  },
+  "devDependencies": {
+    "@eywaria-libs/eywarian-vite": "workspace:*",
+    "@types/node": "22.15.21",
+    "typescript": "6.0.3",
+    "vite": "8.0.14",
+    "vite-plugin-solid": "2.11.0"
+  }
+}

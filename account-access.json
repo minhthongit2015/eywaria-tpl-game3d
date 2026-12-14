@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "packages": [
+    {
+      "package": "packages/app",
+      "disposition": "optional",
+      "basis": "local-only",
+      "reason": "The game plays with no account and no server, so the account entry in its header is a link and never a gate: the shared account pages, several accounts at once and the account menu are mounted, and none of them waits for the server."
+    }
+  ]
+}
